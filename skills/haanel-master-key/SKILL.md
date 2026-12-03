@@ -11,7 +11,7 @@ Full 24-part conversion of Haanel's week-by-week course. Each chapter in `refere
 ## How to Use This Skill
 
 1. **Question touches a specific concept?** → Read the mapped chapter (index below).
-2. **General request** ("apply the Master Key", "what would Haanel say") → read `references/chapters/` index + Part 1, then the most relevant chapters. Never paraphrase from memory — open the chapter file.
+2. **General request** ("apply the Master Key", "what would Haanel say") → read the `references/chapters/` index + Part 1, then the most relevant chapters. Never paraphrase from memory — open the chapter file.
 3. **Practice guidance** → every chapter's "Worked Example" is the exact exercise Haanel assigns for that week. The system is sequential: Part 1 stillness → Part 2 inhibition → Part 3 relaxation → ... each builds on the previous.
 4. **Study with Vlad** → walk parts in order; after each, do the exercise. Track which exercise is "assigned" by part number.
 
@@ -55,6 +55,6 @@ Full 24-part conversion of Haanel's week-by-week course. Each chapter in `refere
 
 ## Files
 
-- `references/references/chapters/ch01…ch24-*.md` — the 24 part-chapters (~6 KB each)
+- `references/chapters/` — the 24 part-chapters, ch01…ch24 (~6 KB each)
 
 Source: public domain 1916 text, extracted from user's PDF. Conversion followed book-to-skill Full Conversion mode.
