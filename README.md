@@ -1,22 +1,17 @@
-# Agent Skills: The Master Key System & The Inner Work
+# haanel-master-key — Agent Skill
 
-Two book-to-skill study companions built for AI agents (Hermes, Claude, Cursor, any agent that reads markdown skills):
+Book-to-skill study companion for AI agents (Hermes, Claude, Cursor, any agent that reads markdown skills): **The Master Key System** — Charles F. Haanel (1916), **public domain**, all 24 parts.
 
-| Skill | Book | Status | Chapters |
-|---|---|---|---|
-| [`skills/haanel-master-key`](skills/haanel-master-key/SKILL.md) | *The Master Key System* — Charles F. Haanel (1916) | **Public domain** — all 24 parts | `chapters/ch01…ch24` |
-| [`skills/the-inner-work`](skills/the-inner-work/SKILL.md) | *The Inner Work* — Mathew & Sarah Weiss | **Copyrighted book** — these are paraphrased study notes (quotes ≤ 2 sentences), not a reproduction | `chapters/ch05…ch11b` |
+Companion skill: [the-inner-work](https://github.com/vladchatware/the-inner-work) (Weiss study notes).
 
-## What each skill gives an agent
+## What this skill gives an agent
 
-- **haanel-master-key** — every Part as a structured chapter: Core Idea, Haanel's own framework names, Key Concepts, Mental Models, the exact weekly exercise (Worked Example), Anti-patterns, Key Takeaways. Cross-part doctrine spine: thought-as-cause, the two minds, solar plexus, Law of Attraction. The system is sequential — Part 1 stillness → Part 2 inhibition → … — each exercise builds on the last.
-- **the-inner-work** — the consciousness spectrum (contracted 3D wound-states → expanded 5D themes), 8 wound diagnostic cards with a shared schema (Trigger / Root Program / Coping Strategies / Physical Manifestation / Healing / New Narrative), and the 3-step practice: Awareness → Identify Root Program → Release & Replace.
+Every Part as a structured chapter: Core Idea, Haanel's own framework names, Key Concepts, Mental Models, the exact weekly exercise (Worked Example), Anti-patterns, Key Takeaways. Cross-part doctrine spine: thought-as-cause, the two minds, solar plexus, Law of Attraction. The system is sequential — Part 1 stillness → Part 2 inhibition → … — each exercise builds on the last.
 
 ## Install (Hermes Agent)
 
 ```bash
-hermes skills install vladchatware/inner-work-master-key/haanel-master-key
-hermes skills install vladchatware/inner-work-master-key/the-inner-work
+hermes skills install vladchatware/haanel-master-key/haanel-master-key
 ```
 
 Any other agent: clone the repo and point your skill loader at `skills/<name>/SKILL.md`.
