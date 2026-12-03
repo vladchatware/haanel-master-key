@@ -25,7 +25,7 @@ Everything you experience is colored by your **Theme of Consciousness** — a lo
 | ch07 | Themes overview — the full consciousness spectrum (3D/4D/5D), Emoto experiments |
 | ch08 | The Inner Work practice — Awareness → Identify Root Program → Release & Replace |
 | ch09 | Healing the wounded themes — intro + how the wound cards work |
-| references/chapters/ (ch09a–h) | The 8 wound deep-dives, one file each: Rejection, Judgement, Overwhelm, Loss, Distrust, Inadequacy, Violation, Insecurity |
+| ch09a–h (in the chapters folder) | The 8 wound deep-dives, one file each: Rejection, Judgement, Overwhelm, Loss, Distrust, Inadequacy, Violation, Insecurity |
 | ch10a–b | Accepting Our Destiny — expanded themes: Accountability, Ease, Self-Motivation, Acceptance, Understanding |
 | ch11a–b | True Freedom & Lasting Happiness — Love, Spirit themes, final synthesis |
 
