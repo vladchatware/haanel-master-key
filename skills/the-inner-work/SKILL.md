@@ -40,3 +40,24 @@ Everything you experience is colored by your **Theme of Consciousness** — a lo
 - Book's capitalized terms preserved: Theme of Consciousness, Inner Work, Root Program, ego, paradigm, true Self.
 - All wound files share the same section structure for side-by-side comparison.
 - Healing framing is clinical/supportive; violation material includes the book's professional-support caveat.
+
+## Files
+
+- `references/chapters/` — study-note chapters:
+- `references/chapters/ch05-anatomy-of-thought.md`
+- `references/chapters/ch06-presence-awareness.md`
+- `references/chapters/ch07-themes-overview.md`
+- `references/chapters/ch08-practicing-inner-work.md`
+- `references/chapters/ch09-healing-the-wounded-themes.md`
+- `references/chapters/ch09a-wound-of-rejection.md`
+- `references/chapters/ch09b-wound-of-judgement.md`
+- `references/chapters/ch09c-wound-of-overwhelm.md`
+- `references/chapters/ch09d-wound-of-loss.md`
+- `references/chapters/ch09e-wound-of-distrust.md`
+- `references/chapters/ch09f-wound-of-inadequacy.md`
+- `references/chapters/ch09g-wound-of-violation.md`
+- `references/chapters/ch09h-wound-of-insecurity.md`
+- `references/chapters/ch10a-accepting-destiny-part1.md`
+- `references/chapters/ch10b-accepting-destiny-part2.md`
+- `references/chapters/ch11a-true-freedom-part1.md`
+- `references/chapters/ch11b-true-freedom-part2.md`

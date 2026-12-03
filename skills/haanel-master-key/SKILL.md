@@ -55,6 +55,27 @@ Full 24-part conversion of Haanel's week-by-week course. Each chapter in `refere
 
 ## Files
 
-- `references/chapters/` — the 24 part-chapters, ch01…ch24 (~6 KB each)
-
-Source: public domain 1916 text, extracted from user's PDF. Conversion followed book-to-skill Full Conversion mode.
+- `references/chapters/ch01-the-inside-world.md`
+- `references/chapters/ch02-the-basic-principles.md`
+- `references/chapters/ch03-the-conscious-mind-solar-plexus.md`
+- `references/chapters/ch04-thought-as-cause.md`
+- `references/chapters/ch05-the-creative-mind.md`
+- `references/chapters/ch06-the-brain-of-thought.md`
+- `references/chapters/ch07-visualization.md`
+- `references/chapters/ch08-thought-and-creation.md`
+- `references/chapters/ch09-affirmation-and-health.md`
+- `references/chapters/ch10-harmony-and-abundance.md`
+- `references/chapters/ch11-inductive-reasoning.md`
+- `references/chapters/ch12-concentration.md`
+- `references/chapters/ch13-dreams-and-visions.md`
+- `references/chapters/ch14-the-creative-power-of-thought.md`
+- `references/chapters/ch15-the-law-of-growth.md`
+- `references/chapters/ch16-harmony-and-vibration.md`
+- `references/chapters/ch17-the-ideal-unfolds.md`
+- `references/chapters/ch18-attractive-power.md`
+- `references/chapters/ch19-the-search-for-truth.md`
+- `references/chapters/ch20-the-spirit-of-things.md`
+- `references/chapters/ch21-the-law-of-thought.md`
+- `references/chapters/ch22-seeds-of-health.md`
+- `references/chapters/ch23-the-law-of-success-in-service.md`
+- `references/chapters/ch24-contemplation-and-ideals.md`
